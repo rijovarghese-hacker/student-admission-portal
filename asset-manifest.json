@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/student-admission-portal/static/css/main.a5f5de44.css",
+    "main.js": "/student-admission-portal/static/js/main.82508881.js",
+    "index.html": "/student-admission-portal/index.html",
+    "main.a5f5de44.css.map": "/student-admission-portal/static/css/main.a5f5de44.css.map",
+    "main.82508881.js.map": "/student-admission-portal/static/js/main.82508881.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.a5f5de44.css",
+    "static/js/main.82508881.js"
+  ]
+}
